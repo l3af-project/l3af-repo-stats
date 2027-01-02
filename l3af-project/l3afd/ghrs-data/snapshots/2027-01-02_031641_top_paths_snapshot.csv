@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/l3af-project/l3afd,19,12
+/l3af-project/l3afd/issues,5,4
+/l3af-project/l3afd/blob/main/CMakeLists.txt,4,4
+/l3af-project/l3afd/blob/1eb099d6adaf8432200354f316b4a40372d5c4f7/mocks/mocked_interfaces.go,3,3
+/l3af-project/l3afd/blob/e10cebc795e8d529c44644cd38bffbb31c4c90a5/docs/swagger.md,3,3
+/l3af-project/l3afd/blob/1eb099d6adaf8432200354f316b4a40372d5c4f7/docs/swagger.md,2,2
+/l3af-project/l3afd/blob/33fbb9c92b90553bc8f1d919b9e06559cdb47cc5/docs/CONTRIBUTING.md,2,2
+/l3af-project/l3afd/blob/56197caee48f474e05f7387b55a8b7ddb732c9d7/restart/restart_test.go,2,2
+/l3af-project/l3afd/blob/61a9c83e4049ab9e10c5a0318f09d5e91c8a0f56/config/l3afd.cfg,2,2
+/l3af-project/l3afd/blob/6b2eaadf6a47b75c207d932ea35390bd03291873/docs/swagger.yaml,2,2
